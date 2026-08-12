@@ -2,27 +2,31 @@
 
 ## 本机环境
 
-- 操作系统：macOS 26.3.1（darwin）
-- Node 版本：v25.6.1
+- 运行日期：2026-08-12
+- 操作系统：macOS（darwin）
+- Node 版本：v26.0.0
+- npm 版本：11.12.1
 - 是否需要账号：否
 - 是否需要 API Key：否
 
 ## 运行命令
 
 ```
-npm install
 npm run lint
-npm run format
 npm run format:check
 ```
 
 ## 运行结果
 
-（2026-05-19）`eslint .` 通过；`prettier --check` 在 `format` 后通过。
+本次复用仓库既有且被忽略的 `node_modules/`，没有安装、升级或自动改写文件。
+
+- `eslint .` 通过；
+- `prettier --check .` 报告全部匹配文件符合格式；
+- 两个只读门禁运行后没有新增追踪改动。
 
 ## 报错记录
 
-无（本次自检）。取消 `src/messy.js` 里 `unused` 注释可复现 ESLint 告警（见 README）。
+无（本次自检）。
 
 ## 我是否真正理解了这个工具的一句话总结
 
